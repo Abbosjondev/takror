@@ -1,0 +1,46 @@
+import {
+  Book,
+  BookOpen,
+  Brain,
+  Calculator,
+  ClipboardList,
+  Code,
+  FlaskConical,
+  Globe,
+  GraduationCap,
+  Heart,
+  Languages,
+  Landmark,
+  Layers,
+  Leaf,
+  Lightbulb,
+  Music,
+  Palette,
+  PenTool,
+  Sparkles,
+} from 'lucide-react'
+import type { LucideIcon } from 'lucide-react'
+
+export const iconMap: Record<string, LucideIcon> = {
+  Book,
+  BookOpen,
+  Brain,
+  Calculator,
+  ClipboardList,
+  Code,
+  FlaskConical,
+  Globe,
+  GraduationCap,
+  Heart,
+  Languages,
+  Landmark,
+  Layers,
+  Leaf,
+  Lightbulb,
+  Music,
+  Palette,
+  PenTool,
+  Sparkles,
+}
+
+export const ICON_OPTIONS = Object.keys(iconMap)

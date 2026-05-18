@@ -1,0 +1,56 @@
+{
+  "name": "takror",
+  "private": true,
+  "version": "1.0.0",
+  "description": "O'rganishni yaxshi bosqichga olib chiqish uchun",
+  "author": {
+   "name": "Abbosjon",
+   "email": "gmail@abboc.uz"
+  },
+  "type": "module",
+  "main": "dist/main/index.js",
+  "homepage": "https://takror.codev.uz", 
+  "scripts": {
+    "dev": "electron-vite dev",
+    "dev:linux": "ELECTRON_CLI_ARGS='[\"--disable-gpu\",\"--disable-software-rasterizer\"]' xvfb-run -a electron-vite dev",
+    "build": "electron-vite build && electron-builder",
+    "build:win": "electron-vite build && electron-builder --win --x64",
+    "build:linux": "electron-vite build && electron-builder --linux AppImage deb",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "electron-vite preview"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "date-fns": "^3.6.0",
+    "electron-store": "^8.1.0",
+    "framer-motion": "^11.0.0",
+    "lucide-react": "^0.468.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-error-boundary": "^4.0.12",
+    "react-window": "^1.8.10",
+    "recharts": "^2.12.7",
+    "zustand": "^4.5.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.10",
+    "@types/node": "^20.14.10",
+    "@types/react": "^18.2.64",
+    "@types/react-dom": "^18.2.21",
+    "@types/react-window": "^1.8.8",
+    "@typescript-eslint/eslint-plugin": "^7.1.1",
+    "@typescript-eslint/parser": "^7.1.1",
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.19",
+    "electron": "^30.0.1",
+    "electron-builder": "^24.13.3",
+    "electron-vite": "^2.0.0",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.5",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.7",
+    "typescript": "^5.2.2",
+    "vite": "^5.1.6"
+  }
+}
