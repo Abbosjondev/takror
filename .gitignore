@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+release/
+out/
+*.exe
+*.AppImage
+*.deb
+linux-unpacked/
+win-unpacked/
