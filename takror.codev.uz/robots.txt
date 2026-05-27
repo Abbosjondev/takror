@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://takror.codev.uz/sitemap.xml
+
+# Favicon papkasiga indekslash shart emas
+Disallow: /favicon/
